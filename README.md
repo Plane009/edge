@@ -1,6 +1,6 @@
 # Edge 边缘节点官网
 
-Edge 边缘节点官网入口：[点击进入 Edge 官网](https://aff.kitdude.com/bianyuan)
+Edge 边缘节点官网入口：[点击进入 Edge 官网](https://aff.kitdude.com/bianyuan?utm_source=github.com%2FPlane009%2Fedge&utm_content=article_inline)
 
 Edge 的页面品牌为“边缘节点”，主打全 IPLC 专线、原生 IP、全节点 1 倍率和多地区节点。常规套餐月付 ¥25 起，月流量从 120 GB 到 1 TB，另有体验月付和限时年付套餐，适合希望按流量与预算逐级选择的用户。
 
@@ -52,7 +52,7 @@ Edge 边缘节点的套餐从 50 GB 体验包到 1 TB 极限套餐，覆盖轻�
 
 ### Edge 官网地址是什么？
 
-Edge 边缘节点官网入口为：[https://aff.kitdude.com/bianyuan](https://aff.kitdude.com/bianyuan)。
+Edge 边缘节点官网入口为：[https://aff.kitdude.com/bianyuan](https://aff.kitdude.com/bianyuan?utm_source=github.com%2FPlane009%2Fedge&utm_content=article_inline)。
 
 ### Edge 是什么线路？
 
@@ -68,4 +68,4 @@ Edge 页面标注全部套餐使用 IPLC 专线，全部节点按 1 倍率计算
 
 ## 进入 Edge 边缘节点官网
 
-[点击进入 Edge 官网，查看套餐和节点](https://aff.kitdude.com/bianyuan)
+[点击进入 Edge 官网，查看套餐和节点](https://aff.kitdude.com/bianyuan?utm_source=github.com%2FPlane009%2Fedge&utm_content=article_inline)
